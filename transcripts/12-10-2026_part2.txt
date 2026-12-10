@@ -1,0 +1,75 @@
+﻿# Krisp ID: 01a2603110227475b244ca3b46932b06 | Started (BKK): 2026-12-10 22:42 | Duration: 8.1 min
+Speaker 1 | 00:00
+ Sorry, but that is just a good thing for some reason. Sorry.
+Speaker 2 | 00:03
+ Okay, don't worry.
+Speaker 1 | 00:05
+ I'm just concerned that England is going to be in a, I don't want to say a dark ages. I don't want to be so morbid. It's going to be England's going to see a very, we're going to be quite far behind the rest of the world. We already are. Poland is about to overtake. In GDP. Per capita. So I'm very concerned. England's not doing very well. And this is just going to increase England being left behind.
+Speaker 2 | 00:44
+ Well, yeah, because we have that idea that it's a stealer, a potencia, that's another word, like one of the big, powerful countries in the world. We still have that thought. Besides Brexit and everything, but But I don't think Spain has AI either. Probably not.
+Speaker 1 | 01:18
+ Because the day that the Americans or the Chinese say no more AI for Europe.
+Speaker 2 | 01:25
+ That's true. Yeah, we're done. Yeah, because I was, I was watching another video and they were saying that America had to go on with it because China, as soon as one of the two countries has stopped, the other one is going to be over them.
+ 
+Yeah. They need to go on. That I never thought about that. That's true.
+Speaker 1 | 01:50
+ And China is doing a different approach. They're trying to do second closest is their they don't want to be number one, second closest.
+Speaker 2 | 02:02
+ Second closest. Okay, okay, yeah, I.
+Speaker 1 | 02:04
+ Understand. Yeah. So they don't want to be the best, but they just want to be super behind them. Exactly right behind them, and so they're not, they're not, it's not costing them the discovery fee. Right, so...
+Speaker 2 | 02:23
+ Yeah, they don't take the risk.
+Speaker 1 | 02:25
+ Yeah. And they're trying to flood the market with, in China, they're trying to give away the AI model for free. To other Chinese companies. As well, but it's not working well. It's not working well, that part is not working well.
+Speaker 2 | 02:44
+ And what is the US doing then?
+Speaker 1 | 02:47
+ Well, the US are very lucky. They had NVIDIA, so NVIDIA, Oh, like.
+Speaker 2 | 02:54
+ The company? From the guy?
+Speaker 1 | 02:56
+ Yeah. Yes. So NVIDIA are quite They're not lucky, but they are quite lucky that they had, they were in a different industry, video games. So what happened was, is even I only bought NVIDIA graphics cards, what they make the AI on.
+ 
+So what they did was, about 15 years ago, they gave us the files. It's called CUDA, and they gave it to me, they gave it to everybody, and all the gamers we would use the CUDA files, and we made it mass use.
+ 
+Okay, so gamers, people play video games, made the files, the software, mass use because the software video games is the biggest entertainment property on the planet. Okay, it's bigger than any entertainment thing, music, music, film, I think it's bigger than the movie industry and the film industry combined times 13.
+ 
+It's how big it is. It dwarfs it. And other entertainment things as well. But they managed to get it everywhere before AI. So they're very lucky. Very, very lucky. And then, obviously, the AI, the AI boom has come with ChatGPT.
+ 
+And ChatGPT worked with NVIDIA. So NVIDIA had the installation base. Okay, they had the installation base across the world for video games. And so they're in a unique position, very unique, where it's like saying, hey, you can't use Android or iOS software now.
+ 
+But we do. Everyone uses Android or iOS, and NVIDIA is that company. So they're very lucky. America has a unique advantage super unique advantage adoption mainstream adoption before they even knew they had mainstream adoption very lucky very lucky.
+Speaker 2 | 05:20
+ So it was a lucky thing.
+Speaker 1 | 05:22
+ Really. Yeah, maybe lucky is a bit unfair. It was unforeseen in its conception. It was unforeseen. The decisions that that company made were not for AI. They were for video games and self-driving cars and things like that.
+ 
+And then another company, ChatGPT, created the AI model, right? They were the first company to create the AI model, and they used NVIDIA's products. So, yeah, yeah. So, very smart people, obviously, it's super hard what they do. We can't take their success away from them, not at all, but there is a bit of smart people doing the right thing and then getting lucky. I believe, yeah.
+Speaker 2 | 06:22
+ Yeah. Yeah. One thing follows the other. Yeah. Because you're waiting on that.
+Speaker 1 | 06:27
+ Basically, AI requires low-level math very fast. And it just, and so video games requires the same. So a CPU does your computer, what you're using now, it does large numbers It does large numbers slow.
+ 
+Okay, so large numbers fast, but only a few. But the graphics card does small numbers really fast and millions of them. So video games and AI are the same. The same foundation. It's like, oh, like, like rain.
+ 
+Like rain. Yeah, yeah. Yeah, it's really interesting. So what do you have planned for the rest of the week?
+Speaker 2 | 07:17
+ I'm going to just start my car now because it's been for five days without. Oh.
+Speaker 1 | 07:22
+ Yes, yes.
+Speaker 2 | 07:24
+ And I have classes for the masters tomorrow. And I have to go to the doctor in the morning. So masters and maybe a small trip somewhere. If I feel better.
+Speaker 1 | 07:35
+ It's very cool. I hope you do feel better. Do you have a hot water bottle? A hot water bottle? I do.
+Speaker 2 | 07:44
+ I live out of this. I need it.
+Speaker 1 | 07:49
+ Okay, well, I'll let you go and rest. But thank you very much for.
+Speaker 2 | 07:52
+ Your time. It's always lovely talking to.
+Speaker 1 | 07:54
+ You. Thank you very.
+Speaker 2 | 07:55
+ Much. Thank you. Thank you. Goodbye. Always. Bye-bye.
